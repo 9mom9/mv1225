@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://9mom9.github.io/mv1225/sitemap.xml
